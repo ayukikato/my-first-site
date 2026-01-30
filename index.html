@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ayuki先生のポートフォリオ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #0277bd;
+            --hobbies-color: #0097a7;
+            --bg-color: #e1f5fe;
+            --card-bg: #ffffff;
+            --text-color: #333333;
+        }
+
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 600px;
+            background-color: var(--card-bg);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .container:hover {
+            transform: translateY(-5px);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 2rem;
+            margin-bottom: 30px;
+            border-bottom: 2px solid var(--bg-color);
+            padding-bottom: 15px;
+            display: inline-block;
+        }
+
+        .profile-section {
+            margin-top: 20px;
+            text-align: left;
+        }
+
+        .profile-item {
+            margin-bottom: 20px;
+            display: flex;
+            align-items: baseline;
+            flex-wrap: wrap;
+        }
+
+        .label {
+            font-weight: 700;
+            color: var(--primary-color);
+            min-width: 80px;
+            margin-right: 10px;
+        }
+
+        .value {
+            font-size: 1.1rem;
+        }
+
+        .tag {
+            display: inline-block;
+            background-color: var(--hobbies-color);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-right: 5px;
+            margin-bottom: 5px;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .profile-item {
+                flex-direction: column;
+            }
+
+            .label {
+                margin-bottom: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>ayuki先生のポートフォリオ</h1>
+
+        <div class="profile-section">
+            <div class="profile-item">
+                <span class="label">名前:</span>
+                <span class="value">ayuki</span>
+            </div>
+
+            <div class="profile-item">
+                <span class="label">担当教科:</span>
+                <span class="value">地歴公民 (日本史)</span>
+            </div>
+
+            <div class="profile-item">
+                <span class="label">趣味:</span>
+                <div class="value">
+                    <span class="tag">旅行</span>
+                    <span class="tag">サウナ</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
